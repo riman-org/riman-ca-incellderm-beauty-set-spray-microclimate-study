@@ -858,5 +858,9 @@
       ],
       "conclusion": "Le RIMAN Skincare INCELLDERM Beauty Set & Stay Makeup Spray démontre une performance technique supérieure dans l'adaptation au microclimat, en particulier en ce qui concerne la résistance à l'humidité et l'intégrité de la barrière. Cependant, le succès commercial au Canada est actuellement contraint par la sensibilité au prix et l'accessibilité limitée. Pour améliorer le Net Promoter Score de son état négatif actuel, RIMAN doit renforcer la perception de valeur grâce à un marketing éducatif sur les avantages de la nanoémulsion brevetée et étendre les réseaux de distribution physique. Cibler les cliniques B2B et les consommateurs finaux aisés qui privilégient la transparence des ingrédients offre la voie la plus viable pour une croissance immédiate."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
